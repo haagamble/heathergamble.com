@@ -12,7 +12,7 @@ This was one of those weeks. <!-- excerpt -->
 
 Our grandkids were visiting, so most of my time was spent with them and exploring Athens together. There was very little structured language study.
 
-I did manage to use a few basic Greek phrases—_hello_, _how are you_, _thank you_—and I did some sign reading around town (see my post about [Reading Signs Around Town](/posts/2026-02-12-reading-signs/). But compared to other weeks, my study time was very small.
+I did manage to use a few basic Greek phrases—_hello_, _how are you_, _thank you_—and I did some sign reading around town (see my post about [Reading Signs Around Town](/diary/reading-signs/)). But compared to other weeks, my study time was very small.
 
 That raises an important question for language learners:
 
