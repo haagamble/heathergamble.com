@@ -23,7 +23,7 @@ A rule of thumb I have often suggested is to aim for **about thirty hours a week
 For example:
 
 - shopping in local markets
-- talking with neighbors
+- talking with neighbours
 - reading signs and notices around town
 - listening to conversations and media in the language
 

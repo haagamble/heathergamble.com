@@ -18,7 +18,7 @@ Some Greek words used in daily life look almost identical to their English equiv
 | τηλέφωνο   | telephone  |
 | φωτογραφία | photograph |
 | πρόγραμμα  | program    |
-| κέντρο     | center     |
+| κέντρο     | centre     |
 | ιδέα       | idea       |
 | νέος       | new        |
 | φαρμακείο  | pharmacy   |

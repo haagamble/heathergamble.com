@@ -30,7 +30,7 @@ Some words were easy to recognize because they are very close to English:
 
 - pharmacy
 - coffee
-- center
+- centre
 
 Other words I learned simply because I saw them again and again:
 
